@@ -10,6 +10,9 @@ use soroban_sdk::{
     contract, contractimpl, contracttype, symbol_short, token, Address, Env, String,
 };
 
+#[cfg(all(test, feature = "testutils"))]
+mod fuzz_tests;
+
 #[contracttype]
 #[derive(Clone, Debug, PartialEq)]
 pub enum JobStatus {

@@ -1,5 +1,8 @@
 #![no_std]
 
+#[cfg(all(test, feature = "testutils"))]
+mod fuzz_tests;
+
 use soroban_sdk::{
     contract, contractimpl, contracttype, token, vec, Address, Bytes, Env, IntoVal, String, Symbol,
 };
